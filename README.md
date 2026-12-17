@@ -15,10 +15,10 @@ This package contains all three requested deliverables:
 
 ## Install
 
-Copy the files into the repository, then rename:
+`assets/ships/ship_manifest.json` is the tracked canonical 74-ship registry.
+The 54-ship starter is for reference only; do not copy it over the canonical registry.
 
 ```bash
-cp assets/ships/ship_manifest.starter.json assets/ships/ship_manifest.json
 python -m pip install pillow jsonschema
 ```
 
@@ -26,13 +26,15 @@ python -m pip install pillow jsonschema
 
 ```bash
 python scripts/audit_ship_hulls.py \
-  --root . \
+  --root . --strict \
   --manifest assets/ships/ship_manifest.json \
   --schema assets/ships/ship_manifest.schema.json \
   --report build/ship-audit.md \
   --json-report build/ship-audit.json \
   --contact-sheet build/ship-contact-sheet.png
 ```
+
+Strict mode exits nonzero when the audit reports warnings or errors. It does not approve assets.
 
 The starter manifest deliberately marks every hull `pending_review`.
 Do not mark a hull `approved` until its contact-sheet image, orientation,
