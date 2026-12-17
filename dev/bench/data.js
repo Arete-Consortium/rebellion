@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1792990287043,
+  "lastUpdate": 1797515461153,
   "repoUrl": "https://github.com/Arete-Consortium/rebellion",
   "entries": {
     "Rust Benchmarks": [
@@ -102,6 +102,56 @@ window.BENCHMARK_DATA = {
           {
             "name": "score_get_grade_x10000",
             "value": 5,
+            "range": "± 0",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Arete-Consortium",
+            "username": "Arete-Consortium"
+          },
+          "committer": {
+            "name": "Arete-Consortium",
+            "username": "Arete-Consortium"
+          },
+          "id": "422062a931de16aa8537a769478bfbddf4aa923f",
+          "message": "Fix seven Cargo audit findings in the lockfile",
+          "timestamp": "2026-10-26T04:15:28Z",
+          "url": "https://github.com/Arete-Consortium/rebellion/pull/62/commits/422062a931de16aa8537a769478bfbddf4aa923f"
+        },
+        "date": 1797515457635,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "score_on_kill_x1000",
+            "value": 1259,
+            "range": "± 41",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "spatial_grid_insert_query_500",
+            "value": 17035,
+            "range": "± 222",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "heat_classify_x10000",
+            "value": 12531,
+            "range": "± 499",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "combo_update_1000_frames",
+            "value": 3102,
+            "range": "± 60",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "score_get_grade_x10000",
+            "value": 1,
             "range": "± 0",
             "unit": "ns/iter"
           }
