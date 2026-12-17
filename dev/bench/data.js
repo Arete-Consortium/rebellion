@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797515461153,
+  "lastUpdate": 1797518347600,
   "repoUrl": "https://github.com/Arete-Consortium/rebellion",
   "entries": {
     "Rust Benchmarks": [
@@ -152,6 +152,60 @@ window.BENCHMARK_DATA = {
           {
             "name": "score_get_grade_x10000",
             "value": 1,
+            "range": "± 0",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "AreteDriver@gmail.com",
+            "name": "James C. Young",
+            "username": "AreteDriver"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "1e7d1864c003b152addc6776e965bdb92588ec0a",
+          "message": "fix: update audited Rust dependencies (#62)\n\nCo-authored-by: AreteDriver <AreteDriver@users.noreply.github.com>",
+          "timestamp": "2026-12-17T05:58:00-08:00",
+          "tree_id": "9068655cf2127539bfaddef1d2a05e8e17d1ef93",
+          "url": "https://github.com/Arete-Consortium/rebellion/commit/1e7d1864c003b152addc6776e965bdb92588ec0a"
+        },
+        "date": 1797518343093,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "score_on_kill_x1000",
+            "value": 2201,
+            "range": "± 97",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "spatial_grid_insert_query_500",
+            "value": 18369,
+            "range": "± 277",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "heat_classify_x10000",
+            "value": 26425,
+            "range": "± 159",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "combo_update_1000_frames",
+            "value": 3291,
+            "range": "± 20",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "score_get_grade_x10000",
+            "value": 3,
             "range": "± 0",
             "unit": "ns/iter"
           }
